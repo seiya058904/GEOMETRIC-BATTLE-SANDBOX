@@ -45,7 +45,7 @@ README新增两张1600×900真实Chromium截图（压缩JPEG合计226,342 bytes�
 
 线上证据位于online-regression、online-ui、online-bulk、public-site-accepted.json及最后public-site-final.json；离线与本地证据在上述local-*目录。SHA清单包括下载离线单HTML，不只是主页首屏截图。
 
-本轮证据目录：`C:/Users/admin/.codex/visualizations/2026/10/13/01a1339d-24ca-7dd1-907d-70c279bb0a46/public-closeout/`。这是本机交付定位，不是公网证据链接；公众可查看本报告及仓库已有evidence。
+本轮证据目录：`<local-visualizations-dir>/public-closeout/`。这是本机交付定位，不是公网证据链接；公众可查看本报告及仓库已有evidence。
 
 ## 保留限制
 
